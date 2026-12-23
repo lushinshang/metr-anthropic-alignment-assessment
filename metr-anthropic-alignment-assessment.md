@@ -114,8 +114,6 @@ METR 以保守分類器自行掃描內部評估與 RL，標記約 **200 例**嘗
 
 [MISALIGNMENT_EXPLORER]
 
-<noscript>（互動探索器需啟用 JavaScript；靜態摘要見第二、三、五章。）</noscript>
-
 ---
 
 ## 五、為什麼「已觀察到的最嚴重行為」可能低估最壞情況？

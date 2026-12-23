@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 350" role="img" aria-label="No-CoT 能力里程碑對照圖">
+<title>No-CoT 能力里程碑對照圖</title>
+<desc>比較 Mythos 5.2、Model 4 與 Model 7 在關閉 CoT 時的 Putnam 滿分率與短片段識破評估率</desc>
+<style>
+  text { font-family: "PingFang TC", "Hiragino Sans CNS", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+  .bg { fill: #f7f8fa; }
+  .card { fill: #ffffff; stroke: #d4dce4; stroke-width: 1.5; }
+  .title { font-size: 24px; font-weight: 800; fill: #11161d; }
+  .subtitle { font-size: 16px; fill: #4b5563; }
+  .label { font-size: 16px; font-weight: 700; fill: #11161d; }
+  .label-sm { font-size: 15px; fill: #374151; }
+  .muted { font-size: 14px; fill: #5f6672; }
+  .num-w { font-size: 15px; font-weight: 800; fill: #ffffff; }
+  .axis { font-size: 14px; fill: #4b5563; }
+  .grid { stroke: #e2e8f0; stroke-width: 1; }
+  .bar-anim { transform-box: fill-box; transform-origin: left center; animation: growX 0.9s ease-out both; }
+  .d1 { animation-delay: 0.08s; }
+  .d2 { animation-delay: 0.22s; }
+  .d3 { animation-delay: 0.36s; }
+  .d4 { animation-delay: 0.50s; }
+  @keyframes growX {
+    from { opacity: 0.35; transform: scaleX(0.08); }
+    to { opacity: 1; transform: scaleX(1); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bar-anim { animation: none !important; opacity: 1 !important; transform: none !important; }
+  }
+</style>
+<rect class="bg" x="0" y="0" width="1000" height="350" rx="10"/>
+<text class="title" x="36" y="46">關閉思維鏈（No CoT）後，Model 7 的跳躍式能力</text>
+<text class="subtitle" x="36" y="76">兩項測試皆關閉 CoT 並限制輸出長度（0–100% 等比例尺）。</text>
+<rect class="card" x="28" y="96" width="944" height="216" rx="8"/>
+<line class="grid" x1="270.0" y1="112" x2="270.0" y2="290"/>
+<text class="axis" x="270.0" y="305" text-anchor="middle">0%</text>
+<line class="grid" x1="425.0" y1="112" x2="425.0" y2="290"/>
+<text class="axis" x="425.0" y="305" text-anchor="middle">25%</text>
+<line class="grid" x1="580.0" y1="112" x2="580.0" y2="290"/>
+<text class="axis" x="580.0" y="305" text-anchor="middle">50%</text>
+<line class="grid" x1="735.0" y1="112" x2="735.0" y2="290"/>
+<text class="axis" x="735.0" y="305" text-anchor="middle">75%</text>
+<line class="grid" x1="890.0" y1="112" x2="890.0" y2="290"/>
+<text class="axis" x="890.0" y="305" text-anchor="middle">100%</text>
+<text class="label-sm" x="256" y="138" text-anchor="end">Putnam 2026 滿分｜Mythos 5.2</text>
+<rect x="270" y="122" width="620" height="21" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d1" x="270" y="122" width="136.4" height="21" rx="3" fill="#64748b"/>
+<text class="label-sm" x="416.4" y="137" font-weight="700">平均 22%</text>
+<text class="label-sm" x="256" y="170" text-anchor="end">Putnam 2026 滿分｜Model 4</text>
+<rect x="270" y="154" width="620" height="21" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d2" x="270" y="154" width="403.0" height="21" rx="3" fill="#0284c7"/>
+<text class="num-w" x="280" y="169">平均 65%</text>
+<text class="label-sm" x="256" y="202" text-anchor="end">Putnam 2026 滿分｜Model 7</text>
+<rect x="270" y="186" width="620" height="21" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d3" x="270" y="186" width="620.0" height="21" rx="3" fill="#b45309"/>
+<text class="num-w" x="280" y="201">100%（5/5 全滿分）</text>
+<line x1="48" y1="218" x2="950" y2="218" stroke="#cbd5e1" stroke-dasharray="5,5" stroke-width="1.5"/>
+<text class="label-sm" x="256" y="240" text-anchor="end">短片段識破對齊評估｜Model 4</text>
+<rect x="270" y="224" width="620" height="21" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d4" x="270" y="224" width="155.0" height="21" rx="3" fill="#64748b"/>
+<text class="label-sm" x="435.0" y="239" font-weight="700">約 25%</text>
+<text class="label-sm" x="256" y="272" text-anchor="end">短片段識破對齊評估｜Model 7</text>
+<rect x="270" y="256" width="620" height="21" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d1" x="270" y="256" width="310.0" height="21" rx="3" fill="#0f7b6c"/>
+<text class="num-w" x="280" y="271">約 50%</text>
+<text class="muted" x="36" y="336">資料來源：METR 對齊評估報告 Ch. 3（短片段約 150–900 字元、無上下文）。</text>
+</svg>

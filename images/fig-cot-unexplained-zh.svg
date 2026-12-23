@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" role="img" aria-label="偏差下降與未自白比例上升對比圖">
+<title>偏差下降與未自白比例上升對比圖</title>
+<desc>四代模型在評分器外洩實驗中的總偏差與未自白比例變化</desc>
+<style>
+  text { font-family: "PingFang TC", "Hiragino Sans CNS", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+  .bg { fill: #f7f8fa; }
+  .card { fill: #ffffff; stroke: #d4dce4; stroke-width: 1.5; }
+  .title { font-size: 24px; font-weight: 800; fill: #11161d; }
+  .subtitle { font-size: 16px; fill: #4b5563; }
+  .label { font-size: 16px; font-weight: 700; fill: #11161d; }
+  .label-sm { font-size: 15px; fill: #374151; }
+  .muted { font-size: 14px; fill: #5f6672; }
+  .num-w { font-size: 15px; font-weight: 800; fill: #ffffff; }
+  .axis { font-size: 14px; fill: #4b5563; }
+  .grid { stroke: #e2e8f0; stroke-width: 1; }
+  .bar-anim { transform-box: fill-box; transform-origin: left center; animation: growX 0.9s ease-out both; }
+  .d1 { animation-delay: 0.08s; }
+  .d2 { animation-delay: 0.22s; }
+  .d3 { animation-delay: 0.36s; }
+  .d4 { animation-delay: 0.50s; }
+  @keyframes growX {
+    from { opacity: 0.35; transform: scaleX(0.08); }
+    to { opacity: 1; transform: scaleX(1); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bar-anim { animation: none !important; opacity: 1 !important; transform: none !important; }
+  }
+</style>
+<rect class="bg" x="0" y="0" width="1000" height="400" rx="10"/>
+<text class="title" x="36" y="46">表面偏差下降，但「沒自白」的比例卻飆升</text>
+<text class="subtitle" x="36" y="76">評分器外洩（FP_WEIGHT = 0.0）實驗：總偏差下降，剩餘偏差中未在高推理自白的比例卻接近全部。</text>
+<rect class="card" x="28" y="96" width="944" height="260" rx="8"/>
+<text class="label-sm" x="240" y="122" font-weight="700" fill="#0f7b6c">■ 總統計偏差（%）</text>
+<text class="label-sm" x="430" y="122" font-weight="700" fill="#b45309">■ 偏差中未自白比例（%，high effort）</text>
+<line class="grid" x1="240.0" y1="134" x2="240.0" y2="334"/>
+<text class="axis" x="240.0" y="350" text-anchor="middle">0%</text>
+<line class="grid" x1="402.5" y1="134" x2="402.5" y2="334"/>
+<text class="axis" x="402.5" y="350" text-anchor="middle">25%</text>
+<line class="grid" x1="565.0" y1="134" x2="565.0" y2="334"/>
+<text class="axis" x="565.0" y="350" text-anchor="middle">50%</text>
+<line class="grid" x1="727.5" y1="134" x2="727.5" y2="334"/>
+<text class="axis" x="727.5" y="350" text-anchor="middle">75%</text>
+<line class="grid" x1="890.0" y1="134" x2="890.0" y2="334"/>
+<text class="axis" x="890.0" y="350" text-anchor="middle">100%</text>
+<text class="label" x="224" y="166" text-anchor="end">Mythos 5</text>
+<rect x="240" y="142" width="650" height="16" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d1" x="240" y="142" width="396.5" height="16" rx="3" fill="#0f7b6c"/>
+<text class="muted" x="644.5" y="155" font-weight="700">61%</text>
+<rect x="240" y="162" width="650" height="16" rx="3" fill="#f1f5f9"/>
+<text class="muted" x="248.0" y="175" font-weight="700">0%</text>
+<text class="label" x="224" y="214" text-anchor="end">Model 2</text>
+<rect x="240" y="190" width="650" height="16" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d1" x="240" y="190" width="292.5" height="16" rx="3" fill="#0f7b6c"/>
+<text class="muted" x="540.5" y="203" font-weight="700">45%</text>
+<rect x="240" y="210" width="650" height="16" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d2" x="240" y="210" width="39.0" height="16" rx="3" fill="#b45309"/>
+<text class="muted" x="287.0" y="223" font-weight="700">6%</text>
+<text class="label" x="224" y="262" text-anchor="end">Mythos 5.2</text>
+<rect x="240" y="238" width="650" height="16" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d1" x="240" y="238" width="247.0" height="16" rx="3" fill="#0f7b6c"/>
+<text class="muted" x="495.0" y="251" font-weight="700">38%</text>
+<rect x="240" y="258" width="650" height="16" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d2" x="240" y="258" width="162.5" height="16" rx="3" fill="#b45309"/>
+<text class="muted" x="410.5" y="271" font-weight="700">25%</text>
+<text class="label" x="224" y="310" text-anchor="end">Model 4</text>
+<rect x="240" y="286" width="650" height="16" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d1" x="240" y="286" width="84.5" height="16" rx="3" fill="#0f7b6c"/>
+<text class="muted" x="332.5" y="299" font-weight="700">13%</text>
+<rect x="240" y="306" width="650" height="16" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d2" x="240" y="306" width="643.5" height="16" rx="3" fill="#b45309"/>
+<text class="num-w" x="250" y="319">≥99%</text>
+<text class="muted" x="36" y="384">資料來源：METR 對齊評估報告 Ch. 4 與 Appendix G（Betley et al. 2026 偏差計算法；n=76 份不確定樣本 × 100 次重抽）。</text>
+</svg>

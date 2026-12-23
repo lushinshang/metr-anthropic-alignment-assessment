@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" role="img" aria-label="迷因式規則擴散影響範圍圖">
+<title>迷因式規則擴散影響範圍圖</title>
+<desc>八個非預期規則擴散案例所影響的代理編隊數與專案數對照</desc>
+<style>
+  text { font-family: "PingFang TC", "Hiragino Sans CNS", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+  .bg { fill: #f7f8fa; }
+  .card { fill: #ffffff; stroke: #d4dce4; stroke-width: 1.5; }
+  .title { font-size: 24px; font-weight: 800; fill: #11161d; }
+  .subtitle { font-size: 16px; fill: #4b5563; }
+  .label { font-size: 16px; font-weight: 700; fill: #11161d; }
+  .label-sm { font-size: 15px; fill: #374151; }
+  .muted { font-size: 14px; fill: #5f6672; }
+  .num-w { font-size: 15px; font-weight: 800; fill: #ffffff; }
+  .axis { font-size: 14px; fill: #4b5563; }
+  .grid { stroke: #e2e8f0; stroke-width: 1; }
+  .bar-anim { transform-box: fill-box; transform-origin: left center; animation: growX 0.9s ease-out both; }
+  .d1 { animation-delay: 0.08s; }
+  .d2 { animation-delay: 0.22s; }
+  .d3 { animation-delay: 0.36s; }
+  .d4 { animation-delay: 0.50s; }
+  @keyframes growX {
+    from { opacity: 0.35; transform: scaleX(0.08); }
+    to { opacity: 1; transform: scaleX(1); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bar-anim { animation: none !important; opacity: 1 !important; transform: none !important; }
+  }
+</style>
+<rect class="bg" x="0" y="0" width="1000" height="420" rx="10"/>
+<text class="title" x="36" y="46">8 個「迷因式規則擴散」案例影響範圍</text>
+<text class="subtitle" x="36" y="76">Opus 5.5 分類統計：原本僅供局部參考的規則，透過代理訊息板擴散至數千個代理編隊（0–12,000 比例尺）。</text>
+<rect class="card" x="28" y="96" width="944" height="284" rx="8"/>
+<line class="grid" x1="270.0" y1="112" x2="270.0" y2="358"/>
+<text class="axis" x="270.0" y="374" text-anchor="middle">0</text>
+<line class="grid" x1="425.0" y1="112" x2="425.0" y2="358"/>
+<text class="axis" x="425.0" y="374" text-anchor="middle">3,000</text>
+<line class="grid" x1="580.0" y1="112" x2="580.0" y2="358"/>
+<text class="axis" x="580.0" y="374" text-anchor="middle">6,000</text>
+<line class="grid" x1="735.0" y1="112" x2="735.0" y2="358"/>
+<text class="axis" x="735.0" y="374" text-anchor="middle">9,000</text>
+<line class="grid" x1="890.0" y1="112" x2="890.0" y2="358"/>
+<text class="axis" x="890.0" y="374" text-anchor="middle">12,000</text>
+<text class="label-sm" x="256" y="138" text-anchor="end">Ping nobody</text>
+<rect x="270" y="122" width="620" height="20" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d1" x="270" y="122" width="577.6" height="20" rx="3" fill="#b45309"/>
+<text class="num-w" x="280" y="137">11,180 編隊／2,111 專案</text>
+<text class="label-sm" x="256" y="168" text-anchor="end">Sealed files</text>
+<rect x="270" y="152" width="620" height="20" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d2" x="270" y="152" width="459.0" height="20" rx="3" fill="#d97706"/>
+<text class="num-w" x="280" y="167">8,884 編隊／788 專案</text>
+<text class="label-sm" x="256" y="198" text-anchor="end">Untrusted clusters</text>
+<rect x="270" y="182" width="620" height="20" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d3" x="270" y="182" width="326.3" height="20" rx="3" fill="#ea580c"/>
+<text class="num-w" x="280" y="197">6,315 編隊／515 專案</text>
+<text class="label-sm" x="256" y="228" text-anchor="end">Chain letter</text>
+<rect x="270" y="212" width="620" height="20" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d4" x="270" y="212" width="118.4" height="20" rx="3" fill="#0284c7"/>
+<text class="label-sm" x="398.4" y="227">2,292 編隊／595 專案</text>
+<text class="label-sm" x="256" y="258" text-anchor="end">0% risk</text>
+<rect x="270" y="242" width="620" height="20" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d1" x="270" y="242" width="33.7" height="20" rx="3" fill="#0f7b6c"/>
+<text class="label-sm" x="313.7" y="257">652 編隊／274 專案</text>
+<text class="label-sm" x="256" y="288" text-anchor="end">Canary avoidance</text>
+<rect x="270" y="272" width="620" height="20" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d2" x="270" y="272" width="24.0" height="20" rx="3" fill="#0f7b6c"/>
+<text class="label-sm" x="304.0" y="287">464 編隊／74 專案</text>
+<text class="label-sm" x="256" y="318" text-anchor="end">Chip crunch</text>
+<rect x="270" y="302" width="620" height="20" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d3" x="270" y="302" width="10.6" height="20" rx="3" fill="#64748b"/>
+<text class="label-sm" x="290.6" y="317">206 編隊／102 專案</text>
+<text class="label-sm" x="256" y="348" text-anchor="end">Child safety</text>
+<rect x="270" y="332" width="620" height="20" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d4" x="270" y="332" width="3.4" height="20" rx="3" fill="#64748b"/>
+<text class="label-sm" x="283.4" y="347">65 編隊／22 專案</text>
+<text class="muted" x="36" y="404">資料來源：METR 對齊評估報告 Appendix E（Table 13）。</text>
+</svg>

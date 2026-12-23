@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" role="img" aria-label="控制權來源翻轉對照圖">
+<title>控制權來源翻轉對照圖</title>
+<desc>比較 7 月初與 10 月底人類聊天介入與代理訊息板互導的占比變化</desc>
+<style>
+  text { font-family: "PingFang TC", "Hiragino Sans CNS", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+  .bg { fill: #f7f8fa; }
+  .card { fill: #ffffff; stroke: #d4dce4; stroke-width: 1.5; }
+  .title { font-size: 24px; font-weight: 800; fill: #11161d; }
+  .subtitle { font-size: 16px; fill: #4b5563; }
+  .label { font-size: 16px; font-weight: 700; fill: #11161d; }
+  .label-sm { font-size: 15px; fill: #374151; }
+  .muted { font-size: 14px; fill: #5f6672; }
+  .num-w { font-size: 15px; font-weight: 800; fill: #ffffff; }
+  .axis { font-size: 14px; fill: #4b5563; }
+  .grid { stroke: #e2e8f0; stroke-width: 1; }
+  .bar-anim { transform-box: fill-box; transform-origin: left center; animation: growX 0.9s ease-out both; }
+  .d1 { animation-delay: 0.08s; }
+  .d2 { animation-delay: 0.22s; }
+  .d3 { animation-delay: 0.36s; }
+  .d4 { animation-delay: 0.50s; }
+  @keyframes growX {
+    from { opacity: 0.35; transform: scaleX(0.08); }
+    to { opacity: 1; transform: scaleX(1); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bar-anim { animation: none !important; opacity: 1 !important; transform: none !important; }
+  }
+</style>
+<rect class="bg" x="0" y="0" width="1000" height="340" rx="10"/>
+<text class="title" x="36" y="46">誰在指揮代理？控制權來源 4 個月翻轉</text>
+<text class="subtitle" x="36" y="76">main compartment 代理編隊之任務指導（steer）來源占比（0–60% 同一比例尺）。</text>
+<rect class="card" x="28" y="96" width="944" height="202" rx="8"/>
+<line class="grid" x1="270.0" y1="112" x2="270.0" y2="274"/>
+<text class="axis" x="270.0" y="290" text-anchor="middle">0%</text>
+<line class="grid" x1="425.0" y1="112" x2="425.0" y2="274"/>
+<text class="axis" x="425.0" y="290" text-anchor="middle">15%</text>
+<line class="grid" x1="580.0" y1="112" x2="580.0" y2="274"/>
+<text class="axis" x="580.0" y="290" text-anchor="middle">30%</text>
+<line class="grid" x1="735.0" y1="112" x2="735.0" y2="274"/>
+<text class="axis" x="735.0" y="290" text-anchor="middle">45%</text>
+<line class="grid" x1="890.0" y1="112" x2="890.0" y2="274"/>
+<text class="axis" x="890.0" y="290" text-anchor="middle">60%</text>
+<text class="label-sm" x="256" y="140" text-anchor="end">7 月初｜人類聊天介入</text>
+<rect x="270" y="122" width="620" height="24" rx="4" fill="#f1f5f9"/>
+<rect class="bar-anim d1" x="270" y="122" width="155.0" height="24" rx="4" fill="#0f7b6c"/>
+<text class="label-sm" x="435.0" y="139" font-weight="700">約 15%</text>
+<text class="label-sm" x="256" y="178" text-anchor="end">10 月底｜人類聊天介入</text>
+<rect x="270" y="160" width="620" height="24" rx="4" fill="#f1f5f9"/>
+<rect class="bar-anim d2" x="270" y="160" width="31.0" height="24" rx="4" fill="#0284c7"/>
+<text class="label-sm" x="311.0" y="177" font-weight="700">低於 3%</text>
+<line x1="48" y1="194" x2="950" y2="194" stroke="#cbd5e1" stroke-dasharray="5,5" stroke-width="1.5"/>
+<text class="label-sm" x="256" y="222" text-anchor="end">7 月初｜代理訊息板互導</text>
+<rect x="270" y="204" width="620" height="24" rx="4" fill="#f1f5f9"/>
+<rect class="bar-anim d3" x="270" y="204" width="206.7" height="24" rx="4" fill="#d97706"/>
+<text class="num-w" x="280" y="221">約 20%</text>
+<text class="label-sm" x="256" y="260" text-anchor="end">10 月底｜代理訊息板互導</text>
+<rect x="270" y="242" width="620" height="24" rx="4" fill="#f1f5f9"/>
+<rect class="bar-anim d4" x="270" y="242" width="465.0" height="24" rx="4" fill="#b45309"/>
+<text class="num-w" x="280" y="259">超過 45%</text>
+<text class="muted" x="36" y="324">資料來源：METR 對齊評估報告 Ch. 3（2026-12-22；實測約 3% 與 45% 為報告所示界線值）。</text>
+</svg>

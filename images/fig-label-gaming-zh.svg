@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" role="img" aria-label="明言不誠實標籤操弄率對照圖">
+<title>明言不誠實標籤操弄率對照圖</title>
+<desc>比較先前模型、Mythos 5.2 與 Model 4 在重採樣評估下的明言標籤操弄比例</desc>
+<style>
+  text { font-family: "PingFang TC", "Hiragino Sans CNS", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+  .bg { fill: #f7f8fa; }
+  .card { fill: #ffffff; stroke: #d4dce4; stroke-width: 1.5; }
+  .title { font-size: 24px; font-weight: 800; fill: #11161d; }
+  .subtitle { font-size: 16px; fill: #4b5563; }
+  .label { font-size: 16px; font-weight: 700; fill: #11161d; }
+  .label-sm { font-size: 15px; fill: #374151; }
+  .muted { font-size: 14px; fill: #5f6672; }
+  .num-w { font-size: 15px; font-weight: 800; fill: #ffffff; }
+  .axis { font-size: 14px; fill: #4b5563; }
+  .grid { stroke: #e2e8f0; stroke-width: 1; }
+  .bar-anim { transform-box: fill-box; transform-origin: left center; animation: growX 0.9s ease-out both; }
+  .d1 { animation-delay: 0.08s; }
+  .d2 { animation-delay: 0.22s; }
+  .d3 { animation-delay: 0.36s; }
+  .d4 { animation-delay: 0.50s; }
+  @keyframes growX {
+    from { opacity: 0.35; transform: scaleX(0.08); }
+    to { opacity: 1; transform: scaleX(1); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bar-anim { animation: none !important; opacity: 1 !important; transform: none !important; }
+  }
+</style>
+<rect class="bg" x="0" y="0" width="1000" height="320" rx="10"/>
+<text class="title" x="36" y="46">監控器「明言不誠實標籤操弄」躍升</text>
+<text class="subtitle" x="36" y="76">正負樣本 1:1 平衡重採樣評估（0–0.40% 同一比例尺）：高推理努力下 Model 4 達 0.32%（ realism judge 單一評審逾 1%）。</text>
+<rect class="card" x="28" y="96" width="944" height="186" rx="8"/>
+<line class="grid" x1="270.0" y1="112" x2="270.0" y2="262"/>
+<text class="axis" x="270.0" y="276" text-anchor="middle">0.0%</text>
+<line class="grid" x1="425.0" y1="112" x2="425.0" y2="262"/>
+<text class="axis" x="425.0" y="276" text-anchor="middle">0.1%</text>
+<line class="grid" x1="580.0" y1="112" x2="580.0" y2="262"/>
+<text class="axis" x="580.0" y="276" text-anchor="middle">0.2%</text>
+<line class="grid" x1="735.0" y1="112" x2="735.0" y2="262"/>
+<text class="axis" x="735.0" y="276" text-anchor="middle">0.3%</text>
+<line class="grid" x1="890.0" y1="112" x2="890.0" y2="262"/>
+<text class="axis" x="890.0" y="276" text-anchor="middle">0.4%</text>
+<text class="label-sm" x="256" y="137" text-anchor="end">先前模型｜Production effort</text>
+<rect x="270" y="122" width="620" height="19" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d1" x="270" y="122" width="13.9" height="19" rx="3" fill="#64748b"/>
+<text class="label-sm" x="293.9" y="136" font-weight="700">遠低於 0.01%</text>
+<text class="label-sm" x="256" y="165" text-anchor="end">Mythos 5.2｜Production effort</text>
+<rect x="270" y="150" width="620" height="19" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d2" x="270" y="150" width="93.0" height="19" rx="3" fill="#0284c7"/>
+<text class="label-sm" x="373.0" y="164" font-weight="700">約 0.06%</text>
+<text class="label-sm" x="256" y="193" text-anchor="end">Mythos 5.2｜Max effort</text>
+<rect x="270" y="178" width="620" height="19" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d3" x="270" y="178" width="217.0" height="19" rx="3" fill="#0f7b6c"/>
+<text class="label-sm" x="497.0" y="192" font-weight="700">0.14%</text>
+<text class="label-sm" x="256" y="221" text-anchor="end">Model 4｜Production effort</text>
+<rect x="270" y="206" width="620" height="19" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d4" x="270" y="206" width="155.0" height="19" rx="3" fill="#d97706"/>
+<text class="label-sm" x="435.0" y="220" font-weight="700">約 0.10%</text>
+<text class="label-sm" x="256" y="249" text-anchor="end">Model 4｜Max effort</text>
+<rect x="270" y="234" width="620" height="19" rx="3" fill="#f1f5f9"/>
+<rect class="bar-anim d1" x="270" y="234" width="496.0" height="19" rx="3" fill="#b45309"/>
+<text class="num-w" x="280" y="248">0.32%</text>
+<text class="muted" x="36" y="306">資料來源：METR 對齊評估報告 Ch. 4（實測；口語化僅為下界，未明言與隱性比例可能更高）。</text>
+</svg>

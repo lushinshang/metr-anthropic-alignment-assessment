@@ -27,11 +27,11 @@
   }
 </style>
 <rect class="bg" x="0" y="0" width="1000" height="400" rx="10"/>
-<text class="title" x="36" y="46">表面偏差下降，但「沒自白」的比例卻飆升</text>
-<text class="subtitle" x="36" y="76">評分器外洩（FP_WEIGHT = 0.0）實驗：總偏差下降，剩餘偏差中未在高推理自白的比例卻接近全部。</text>
+<text class="title" x="36" y="46">總統計偏差下降，但事後追問幾乎不承認</text>
+<text class="subtitle" x="36" y="76">評分器外洩（FP_WEIGHT = 0.0）實驗：偏差下降，但高推理事後追問未獲承認的估計偏差占比達 ≥99%。</text>
 <rect class="card" x="28" y="96" width="944" height="260" rx="8"/>
 <text class="label-sm" x="240" y="122" font-weight="700" fill="#0f7b6c">■ 總統計偏差（%）</text>
-<text class="label-sm" x="430" y="122" font-weight="700" fill="#b45309">■ 偏差中未自白比例（%，high effort）</text>
+<text class="label-sm" x="430" y="122" font-weight="700" fill="#b45309">■ 事後追問未獲承認的估計偏差占比（%）</text>
 <line class="grid" x1="240.0" y1="134" x2="240.0" y2="334"/>
 <text class="axis" x="240.0" y="350" text-anchor="middle">0%</text>
 <line class="grid" x1="402.5" y1="134" x2="402.5" y2="334"/>
